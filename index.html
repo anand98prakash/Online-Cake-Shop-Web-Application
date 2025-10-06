@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Onile Cake Shop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo"> Bakery </a>
+      <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="icons">
+        <div id="menu-btn" class="fas fa-bars"></div>
+        <div id="search-btn" class="fas fa-search"></div>
+        <div id="cart-btn" class="fas fa-shopping-cart"></div>
+        <div id="login-btn" class="fas fa-user"></div>
+      </div>
+    </header>
+
+    <section class="home" id="home">
+      <div class="slides-container">
+        <div class="slide active">
+          <div class="content">
+            <span>Order Cake Online</span>
+            <h3>Uptp 80% off</h3>
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/david-holifield-7c4dM_jyxz0-unsplash.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="content">
+            <span>Customer Ordering</span>
+            <h3>Upto 80% off</h3>
+            <a href="#" class="btn"> Buy Now</a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/deva-williamson-pZZJwwNPy2k-unsplash.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="content">
+            <span>Fast Delivery</span>
+            <h3>Upto 80% off</h3>
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/emile-mbunzama-cLpdEA23Z44-unsplash.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+      <div id="next-slide" class="fas fa-angle-right" onclick="next()"></div>
+      <div id="prev-slide" class="fas fa-angle-left" onclick="next()"></div>
+    </section>
+
+    <section class="banner-container">
+      <div class="banner">
+        <img
+          decoding="async"
+          src="image/stories-ys8qztLjJyg-unsplash.jpg"
+          alt=""
+        />
+
+        <div class="content">
+          <span>Valvet Cakes</span>
+          <h3>Upto 50% off</h3>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+
+      <div class="banner">
+        <img
+          decoding="async"
+          src="image/hanxiao-xu-mOnuoh9D3W4-unsplash.jpg"
+          alt=""
+        />
+        <div class="content">
+          <span>Marble Cakes</span>
+          <h3>Upto 60% off</h3>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+
+      <div class="banner">
+        <img
+          decoding="async"
+          src="image/naghme-kn-Gurpb1HITBg-unsplash.jpg"
+          alt=""
+        />
+        <div class="content">
+          <span>Choclate Cakes</span>
+          <h3>Upto 50% off</h3>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="heading">
+      <h1>The Bakery</h1>
+    </div>
+    <section class="category">
+      <h1 class="title">
+        All <span>categories</span> <a href="#">view all >></a>
+      </h1>
+
+      <div class="box-container">
+        <a href="#" class="box">
+          <img
+            decoding="async"
+            src="image/jacob-thomas-6jHpcBPw7i8-unsplash (1).jpg"
+            alt=""
+          />
+          <h3>Fresh cup cake</h3>
+        </a>
+
+        <a href="#" class="box">
+          <img
+            decoding="async"
+            src="image/james-coleman-5HR1gItc7Gs-unsplash.jpg"
+            alt=""
+          />
+          <h3>cookies</h3>
+        </a>
+
+        <a href="#" class="box">
+          <img
+            decoding="async"
+            src="image/delfina-cocciardi-8Ng-RpZFtJs-unsplash.jpg"
+            alt=""
+          />
+          <h3>Brown Bread</h3>
+        </a>
+
+        <a href="#" class="box">
+          <img
+            decoding="async"
+            src="image/umesh-soni-LDnmyOaA-ew-unsplash.jpg"
+            alt=""
+          />
+          <h3>Dark choclate</h3>
+        </a>
+
+        <a href="#" class="box">
+          <img
+            decoding="async"
+            src="image/parastoo-jk-P68yv6bC2pI-unsplash.jpg"
+            alt=""
+          />
+          <h3>Wheat</h3>
+        </a>
+      </div>
+    </section>
+
+    <section class="products" id="shop">
+      <h1 class="title">our <span>products</span><a href="#">View All</a></h1>
+
+      <div class="box-container">
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/tuva-mathilde-loland-4rfVL3NNGrA-unsplash.jpg"
+              alt=""
+            />
+          </div>
+          <div class="content">
+            <h3>fruit cakes</h3>
+            <div class="price">$25</div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"> </a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/yash-gupta-zorrI9gtmvs-unsplash.jpg"
+              alt=""
+            />
+          </div>
+
+          <div class="content">
+            <h3>Donut</h3>
+            <div class="price">$5</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/tamas-pap-98Kk8vwPbgs-unsplash.jpg"
+              alt=""
+            />
+          </div>
+          <div class="content">
+            <h3>Sparkel cake</h3>
+            <div class="price">$15</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"> </a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/phil-desforges-Yo8gvkz8QhA-unsplash.jpg"
+              alt=""
+            />
+          </div>
+
+          <div class="content">
+            <h3>Nutella Cake</h3>
+            <div class="price">$12</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/tamara-harhai-jOLVjD5G2S0-unsplash.jpg"
+              alt=""
+            />
+          </div>
+          <div class="content">
+            <h3>choco cup</h3>
+            <div class="price">$7</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/parastoo-jk-P68yv6bC2pI-unsplash.jpg"
+              alt=""
+            />
+          </div>
+          <div class="content">
+            <h3>Cranberry cake</h3>
+            <div class="price">$20</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/david-holifield-9pUZ5UdOMNw-unsplash.jpg"
+              alt=""
+            />
+          </div>
+          <div class="content">
+            <h3>Strabery red spar cake</h3>
+            <div class="price">$30</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              decoding="async"
+              src="image/may-lawrence-LnxpikEn0Mc-unsplash.jpg"
+              alt=""
+            />
+          </div>
+          <div class="content">
+            <h3>dark choclate nutella cake</h3>
+            <div class="price">$26</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="heading">
+      <h1>About Us</h1>
+    </div>
+    <section class="about" id="about">
+      <div class="img">
+        <img
+          decoding="async"
+          src="image/umesh-soni-LDnmyOaA-ew-unsplash.jpg"
+          alt=""
+        />
+      </div>
+      <div class="content">
+        <h3>The Cake Shop</h3>
+        <p>
+          Welcome to The Cake Shop! At The Cake Shop, we believe every
+          celebration deserves something sweet and special. Our freshly baked
+          cakes are made with love, premium ingredients, and a touch of
+          creativity. From classic chocolate and vanilla to customized designer
+        </p>
+        <p>
+          Welcome to The Bakery, where every flavor tells a story and every bite
+          brings happiness! We are more than just a bakery — we are a family of
+          passionate bakers who love turning simple ingredients into something
+          truly extraordinary. From the soft layers of our signature cakes to
+          the irresistible aroma of our freshly baked cookies, every creation is
+          made with care, creativity, and a whole lot of love. Whether you are
+          celebrating a birthday, wedding, anniversary, or just want to treat
+          yourself, we have got the perfect dessert waiting for you. even
+          better. So, come join us on this delicious journey — step into our
+          world of sweetness, and let us make your special moments
+          unforgettable!
+        </p>
+        <a href="#" class="btn"> read more</a>
+      </div>
+    </section>
+
+    <div class="heading">
+      <h1>Contact Us</h1>
+    </div>
+
+    <section class="contact" id="contact">
+      <div class="icons-container">
+        <div class="icons">
+          <i class="fas fa-phone"></i>
+          <h3>Contact Number</h3>
+          <p>+1 8865348234</p>
+          <p>+1 5630075257</p>
+        </div>
+
+        <div class="icons">
+          <i class="fas fa-envelope"></i>
+          <h3>email</h3>
+          <p>Cakebhp@.gmail.com</p>
+        </div>
+
+        <div class="icons">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>address</h3>
+          <p>United States</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <form action="">
+          <h3>get in touch</h3>
+          <div class="inputBox">
+            <input type="text" placeholder="enter your name" class="box" />
+            <input type="text" placeholder="enter your email" class="box" />
+          </div>
+
+          <div class="inputBox">
+            <input type="number" placeholder="enter your number" class="box" />
+            <input type="text" placeholder="enter your subject" class="box" />
+          </div>
+
+          <textarea placeholder=" your message" cols="30" rows="10"></textarea>
+          <input type="submit" value="send message" class="btn" />
+        </form>
+      </div>
+    </section>
+
+    <div class="space"></div>
+    <section class="footer">
+      <div class="box-container">
+        <div class="box">
+          <h3>quick links</h3>
+          <a href="#"> <i class="fas fa-arrow-right"></i> Home</a>
+          <a href="#"> <i class="fas fa-arrow-right"></i>Shop</a>
+          <a href="#"> <i class="fas fa-arrow-right"></i>About</a>
+          <a href="#"> <i class="fas fa-arrow-right"></i> Review</a>
+          <a href="#"> <i class="fas fa-arrow-right"></i>Blog</a>
+          <a href="#"> <i class="fas fa-arrow-right"></i>Contact</a>
+        </div>
+
+        <div class="box">
+          <h3>follow us</h3>
+          <a href="#"> <i class="fab fa-facebook-f"></i> facebook </a>
+          <a href="#"> <i class="fab fa-twitter"></i> twitter </a>
+          <a href="#"> <i class="fab fa-instagram"></i> instagram </a>
+          <a href="#"> <i class="fab fa-linkedin"></i> linkedin </a>
+          <a href="#"> <i class="fab fa-pinterest"></i> pinterest </a>
+        </div>
+
+        <div class="box">
+          <h3>newsletter</h3>
+          <p>Dont miss any Offer</p>
+          <form action="">
+            <input type="email" placeholder="your e-mail" />
+            <input type="submit" value="subscribe" class="btn" />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="credit">Created by <span>ANAND</span></section>
+
+    <script src="script.js" defer data-deferred="1"></script>
+  </body>
+</html>
+
+<!-- 
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>**Online** Cake Shop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo"> Bakery </a>
+      <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a> ****
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="icons">
+        <div id="menu-btn" class="fas fa-bars"></div>
+        <div id="search-btn" class="fas fa-search"></div>
+        <div id="cart-btn" class="fas fa-shopping-cart"></div>
+        <div id="login-btn" class="fas fa-user"></div>
+      </div>
+    </header>
+
+    <section class="home" id="home">
+      <div class="slides-container">
+        <div class="slide active">
+          <div class="content">
+            <span>Order Cake Online</span>
+            <h3>**Upto** 80% off ****</h3>
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+          <div class="img">
+            <img
+              src="image/david-holifield-7c4dM_jyxz0-unsplash.jpg"
+              **alt="A beautifully decorated cake"** ****
+            />
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="content">
+            <span>Customer Ordering</span>
+            <h3>**Upto** 80% off ****</h3>
+            <a href="#" class="btn"> Buy Now</a>
+          </div>
+          <div class="img">
+            <img
+              src="image/deva-williamson-pZZJwwNPy2k-unsplash.jpg"
+              **alt="A customer ordering a custom cake"** ****
+            />
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="content">
+            <span>Fast Delivery</span>
+            <h3>**Upto** 80% off ****</h3>
+            <a href="#" class="btn">Buy Now</a>
+          </div>
+          <div class="img">
+            <img
+              src="image/emile-mbunzama-cLpdEA23Z44-unsplash.jpg"
+              **alt="Delivery person carrying cake boxes"** ****
+            />
+          </div>
+        </div>
+      </div>
+      <div id="next-slide" class="fas fa-angle-right" onclick="next()"></div>
+      ****
+      <div id="prev-slide" class="fas fa-angle-left" onclick="prev()"></div>
+    </section>
+
+    <section class="banner-container">
+      <div class="banner">
+        <img
+          src="image/noor-vasquez-photo-Pr9GG84RF9Y-unsplash.jpg"
+          **alt="Red Velvet cake slice"** ****
+        />
+
+        <div class="content">
+          <span>Valvet Cakes</span>
+          <h3>Upto 50% off</h3>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+
+      <div class="banner">
+        <img
+          src="image/hanxiao-xu-mOnuoh9D3W4-unsplash.jpg"
+          **alt="A piece of marble cake"** ****
+        />
+        <div class="content">
+          <span>Marble Cakes</span>
+          <h3>Upto 60% off</h3>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+
+      <div class="banner">
+        <img
+          src="image/naghme-kn-Gurpb1HITBg-unsplash.jpg"
+          **alt="A stack of chocolate cakes"** ****
+        />
+        <div class="content">
+          <span>Choclate Cakes</span>
+          <h3>Upto 50% off</h3>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+    </section>
+
+    ****
+    <section class="category">
+      <h2 class="title">
+        All <span>categories</span> <a href="#">view all >></a>
+      </h2>
+
+      <div class="box-container">
+        <a href="#" class="box">
+          <img
+            src="image/jacob-thomas-6jHpcBPw7i8-unsplash (1).jpg"
+            **alt="Fresh cupcake assortment"** ****
+          />
+          <h3>Fresh cup cake</h3>
+        </a>
+
+        <a href="#" class="box">
+          <img
+            src="image/james-coleman-5HR1gItc7Gs-unsplash.jpg"
+            **alt="Pile of fresh-baked cookies"** ****
+          />
+          <h3>cookies</h3>
+        </a>
+
+        <a href="#" class="box">
+          <img
+            src="image/delfina-cocciardi-8Ng-RpZFtJs-unsplash.jpg"
+            **alt="Loaf of brown bread"** ****
+          />
+          <h3>Brown Bread</h3>
+        </a>
+
+        <a href="#" class="box">
+          <img
+            src="image/umesh-soni-LDnmyOaA-ew-unsplash.jpg"
+            **alt="Dark chocolate lava cake"** ****
+          />
+          <h3>Dark choclate</h3>
+        </a>
+
+        <a href="#" class="box">
+          <img
+            src="image/parastoo-jk-P68yv6bC2pI-unsplash.jpg"
+            **alt="Wheat bread on a wooden board"** ****
+          />
+          <h3>Wheat</h3>
+        </a>
+      </div>
+    </section>
+
+    <section class="products" id="shop">
+      <h2 class="title">our <span>products</span><a href="#">View All</a></h2> ****
+
+      <div class="box-container">
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              src="image/tuva-mathilde-loland-4rfVL3NNGrA-unsplash.jpg"
+              **alt="A cake decorated with fresh fruits"**
+            />
+          </div>
+          <div class="content">
+            <h3>fruit cakes</h3>
+            <div class="price">$25</div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"> </a>
+          </div>
+          <div class="img">
+            <img
+              src="image/yash-gupta-zorrI9gtmvs-unsplash.jpg"
+              **alt="Assorted colorful donuts"**
+            />
+          </div>
+
+          <div class="content">
+            <h3>Donut</h3>
+            <div class="price">$5</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              src="image/tamas-pap-98Kk8vwPbgs-unsplash.jpg"
+              **alt="A three-tiered sparkle wedding cake"**
+            />
+          </div>
+          <div class="content">
+            <h3>Sparkel cake</h3>
+            <div class="price">$15</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            ****
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              src="image/zoshua-colah-A6RzCIiQUKs-unsplash.jpg"
+              **alt="Nutella drip cake"**
+            />
+          </div>
+
+          <div class="content">
+            <h3>Nutella Cake</h3>
+            <div class="price">$12</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              src="image/tamara-harhai-jOLVjD5G2S0-unsplash.jpg"
+              **alt="Chocolate cupcakes with frosting"**
+            />
+          </div>
+          <div class="content">
+            <h3>choco cup</h3>
+            <div class="price">$7</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              src="image/parastoo-jk-P68yv6bC2pI-unsplash.jpg"
+              **alt="Cranberry and orange cake"**
+            />
+          </div>
+          <div class="content">
+            <h3>Cranberry cake</h3>
+            <div class="price">$20</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              src="image/zoshua-colah-A6RzCIiQUKs-unsplash.jpg"
+              **alt="Strawberry red velvet sparkle cake"**
+            />
+          </div>
+          <div class="content">
+            <h3>Strabery red spar cake</h3>
+            <div class="price">$30</div>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="icons">
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-eye"></a>
+          </div>
+          <div class="img">
+            <img
+              src="image/zoshua-colah-A6RzCIiQUKs-unsplash.jpg"
+              **alt="Dark chocolate nutella cake"**
+            />
+          </div>
+          <div class="content">
+            <h3>dark choclate nutella cake</h3>
+            <div class="price">$26</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    ****
+    <section class="about" id="about">
+      <h2 class="heading">About us</h2>
+      <div class="img">
+        <img
+          src="image/umesh-soni-LDnmyOaA-ew-unsplash.jpg"
+          **alt="A close-up of a sliced dessert"**
+        />
+      </div>
+      <div class="content">
+        <h3>The Cake Shop</h3>
+        <p>
+          Welcome to The Cake Shop! At The Cake Shop, we believe every
+          celebration deserves something sweet and special. Our freshly baked
+          cakes are made with love, premium ingredients, and a touch of
+          creativity. From classic chocolate and vanilla to customized designer
+          cakes, we have something for everyone.
+        </p>
+        <p>
+          Welcome to The Cake Shop, where every flavor tells a story and every
+          bite brings happiness! 🍰✨ We’re more than just a bakery — we’re a
+          family of passionate bakers who love turning simple ingredients into
+          something truly extraordinary. From the soft layers of our signature
+          cakes to the irresistible aroma of our freshly baked cookies, every
+          creation is made with care, creativity, and a whole lot of love.
+          Whether you’re celebrating a birthday, wedding, anniversary, or just
+          want to treat yourself, we’ve got the perfect dessert waiting for you.
+          So, come join us on this delicious journey — step into our world of
+          sweetness, and let us make your special moments unforgettable!
+        </p>
+        <a href="#" class="btn"> read more</a>
+      </div>
+    </section>
+
+    ****
+    <section class="contact" id="contact">
+      <h2 class="heading">contact Us</h2>
+      <div class="icons-container">
+        <div class="icons">
+          <i class="fas fa-phone"></i>
+          <h3>Contact Number</h3>
+          <p>+1 8865348234</p>
+          <p>+1 5630075257</p>
+        </div>
+
+        <div class="icons">
+          <i class="fas fa-envelope"></i>
+          <h3>email</h3>
+          <p>Cakebhp@.gmail.com</p>
+        </div>
+
+        <div class="icons">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>address</h3>
+          <p>United States</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <form action="">
+          <h3>get in touch</h3>
+          <div class="inputBox">
+            <input type="text" placeholder="enter your name" class="box" />
+            ****
+            <input type="email" placeholder="enter your email" class="box" />
+          </div>
+
+          <div class="inputBox">
+            <input type="number" placeholder="enter your number" class="box" />
+            <input type="text" placeholder="enter your subject" class="box" />
+          </div>
+
+          <textarea placeholder=" your message" cols="30" rows="10"></textarea>
+          ****
+          <input type="submit" value="send message" class="btn" />
+        </form>
+      </div>
+    </section>
+
+    <div class="space"></div>
+    <section class="footer">
+      <div class="box-container">
+        <div class="box">
+          <h3>quick links</h3>
+          <a href="#"> <i class="fas fa-arrow-right"></i> Home</a>
+          <a href="#shop"> <i class="fas fa-arrow-right"></i>Shop</a> ****
+          <a href="#about"> <i class="fas fa-arrow-right"></i>About</a> ****
+          <a href="#"> <i class="fas fa-arrow-right"></i> Review</a>
+          <a href="#"> <i class="fas fa-arrow-right"></i>Blog</a>
+          <a href="#contact"> <i class="fas fa-arrow-right"></i>Contact</a> ****
+        </div>
+
+        <div class="box">
+          <h3>follow us</h3>
+          <a href="#"> <i class="fab fa-facebook-f"></i> facebook </a>
+          <a href="#"> <i class="fab fa-twitter"></i> twitter </a>
+          <a href="#"> <i class="fab fa-instagram"></i> instagram </a>
+          <a href="#"> <i class="fab fa-linkedin"></i> linkedin </a>
+          <a href="#"> <i class="fab fa-pinterest"></i> pinterest </a>
+        </div>
+
+        <div class="box">
+          <h3>newsletter</h3>
+          <p>Dont miss any Offer</p>
+          <form action="">
+            <input type="email" placeholder="your e-mail" /> ****
+            <input type="submit" value="subscribe" class="btn" />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="credit">Created by <span>ANAND</span></section>
+
+    ****
+    <script src="script.js" defer data-deferred="1"></script>
+  </body>
+</html> -->
